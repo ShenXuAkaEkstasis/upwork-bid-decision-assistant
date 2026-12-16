@@ -12,6 +12,10 @@
 
 > 本项目是非官方社区项目，与 Upwork 无隶属、合作或背书关系。它提供经验型决策辅助，不保证面试、合同或收入。
 
+## ClawHub 发布入口
+
+[在 ClawHub 查看 Upwork 投标判断助手](https://docs.clawhub.ai/shenxuakaekstasis/skills/upwork-bid-decision-assistant)。
+
 ## 主要特点
 
 - **先建个人画像**：支持读取 Upwork Freelancer 主页，也支持整页复制、截图、文字或口述。
